@@ -1,0 +1,22 @@
+build:
+    pyinstaller:
+        args:
+            - --collect-data=sv_ttk
+description: Prototype Visual-Novel builder powered by AI.
+models:
+    - name: CompVis/stable-diffusion-v1-4
+      path: models/CompVis/stable-diffusion-v1-4
+      module: diffusers
+      class: StableDiffusionPipeline
+      options: {}
+      tokenizers: []
+      pipelinetag: text-to-image
+      source: hugging_face
+      addtobinaryfile: true
+      isdownloaded: true
+      version: ""
+      accesstoken: ""
+name: H4K3N
+sdk-tag: v1.1.3
+update-suggested: true
+version: 1.0.0
